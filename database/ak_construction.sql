@@ -1,7 +1,6 @@
 CREATE DATABASE IF NOT EXISTS ak_construction;
 
 USE ak_construction;
-
 CREATE TABLE IF NOT EXISTS projects (
     id INT PRIMARY KEY AUTO_INCREMENT,
     title VARCHAR(255) NOT NULL,
